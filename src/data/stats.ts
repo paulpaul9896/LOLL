@@ -2,8 +2,8 @@ export const STATS_META = {
   rank: 'Legend',
   filterRank: '4',
   source: 'wrstats.online',
-  updatedAt: '2026-12-22',
-  updatedLabel: '2026-12-22',
+  updatedAt: '2026-12-23',
+  updatedLabel: '2026-12-23',
   championCount: 0,
 } as const;
 
